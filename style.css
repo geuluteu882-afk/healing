@@ -1,0 +1,140 @@
+/* =========================================================
+    STYLE.CSS — 힐링송 웹페이지 스타일
+    수정하고 싶은 부분은 주석 참고!
+    ========================================================= */
+
+/* 1. 전체 페이지 기본 설정 */
+body {
+     margin: 0;
+     padding: 0;
+     font-family: 'Noto Sans KR', sans-serif;
+     background: linear-gradient(180deg, #d8c7ff, #bde0fe, #cafffb); /* 파스텔 그라데이션 */
+     background-attachment: fixed;
+     color: #333;
+}
+
+/* 2. 헤더 영역 */
+.header {
+     text-align: center;
+     padding: 40px 20px;
+}
+
+.header h1 {
+     font-family: 'Nanum Pen Script', cursive; /* 감성 제목 폰트 */
+     font-size: 3rem;
+     color: #4c3b7f;
+     margin-bottom: 10px;
+}
+
+.header p {
+     font-size: 1.1rem;
+     color: #5a5a5a;
+}
+
+/* 3. 노래 섹션 */
+.song-section {
+     padding: 50px 20px;
+}
+
+.song-section h2 {
+     font-family: 'Nanum Pen Script', cursive;
+     font-size: 2.3rem;
+     color: #3e3a6d;
+     margin-bottom: 25px;
+}
+
+/* 4. 가로형 카드 레이아웃 */
+.song-container {
+     display: flex;
+     flex-direction: row; /* 가로 배치 */
+     gap: 30px;
+     align-items: center;
+     background: rgba(255, 255, 255, 0.45); /* 투명 카드 */
+     backdrop-filter: blur(6px);
+     padding: 25px;
+     border-radius: 20px;
+     box-shadow: 0 4px 12px rgba(100, 100, 100, 0.15);
+     max-width: 1100px; /* 카드 전체 폭 */
+     margin: auto;
+}
+
+/* 5. 썸네일 이미지 */
+.thumbnail {
+     width: 300px; /* 이미지 크기 조정 가능 */
+     height: auto;
+     border-radius: 14px;
+     box-shadow: 0px 6px 12px rgba(90, 90, 90, 0.2);
+     transition: transform 0.3s ease;
+     flex-shrink: 0;
+}
+
+.thumbnail:hover {
+     transform: scale(1.03); /* 살짝 확대 */
+}
+
+/* 6. 텍스트 정보 */
+.song-info {
+     flex: 1; /* 텍스트가 남은 공간 전체 사용 */
+}
+
+.youtube-link {
+     display: inline-block;
+     margin-top: 10px;
+     padding: 8px 14px;
+     background: #4c3b7f; /* 링크 버튼 색 */
+     color: white;
+     text-decoration: none;
+     border-radius: 8px;
+     font-size: 0.95rem;
+     transition: background 0.3s ease;
+}
+
+.youtube-link:hover {
+     background: #372c59; /* 버튼 hover 색상 */
+}
+
+.story {
+     margin-top: 20px;
+     line-height: 1.6;
+     font-size: 1rem;
+}
+
+/* 7. footer */
+.footer {
+     text-align: center;
+     padding: 40px 20px;
+     margin-top: 60px;
+     background: rgba(255, 255, 255, 0.3);
+}
+
+.footer h3 {
+     font-family: 'Nanum Pen Script', cursive;
+     font-size: 2rem;
+     color: #3d3d7a;
+}
+
+.footer p {
+     font-size: 1rem;
+     color: #555;
+}
+
+/* 8. 반응형 디자인 */
+@media (max-width: 768px) {
+     .song-container {
+          flex-direction: column;
+          max-width: 100%;
+     }
+     
+     .thumbnail {
+          width: 100%;
+          max-width: 300px;
+     }
+     
+     .header h1 {
+          font-size: 2rem;
+     }
+     
+     .song-section h2 {
+          font-size: 1.8rem;
+     }
+}
